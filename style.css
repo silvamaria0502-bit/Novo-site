@@ -1,0 +1,29 @@
+header {
+background-color: #df1616;
+color: #000000;
+text-align: center;
+max-width: 800px;
+margin: 0 auto;
+padding: 16px;
+}
+
+main {
+background-color: #f8f2f2;
+color: #a02920;
+max-width: 800px;
+margin: 0 auto;
+padding: 16px;
+}
+
+article {
+    display: flex;
+}
+
+img {
+    width: 80px;
+    width: 80px;
+}
+
+.artigo-autor {
+    font-weight: bold;
+}
